@@ -1,21 +1,16 @@
 # Michael Portale
 
-Columbia CS graduate and product-minded software engineer building reliable, user-facing software across mobile, web, AI-enabled workflows, and backend integrations.
+Software engineer in New York. Columbia CS, 2026.
 
-I am interested in high-ownership software engineering, product engineering, AI, and Forward Deployed Engineering roles in New York City.
+I build full-stack products and AI tools, most recently as a founding engineer at Branch, an app we piloted with 250+ users. Now I'm building AI tools with Claude Code.
 
-## Selected work
+**Branch**, Founding Engineer, Nov 2025 to May 2026. One of three engineers. Community app piloted with 250+ users across 20 partner organizations.
 
-- BetIt (private repo) — Peer-to-peer betting app in React Native, TypeScript, Supabase, and Stripe Connect, with escrowed wagers, KYC, and multi-path bet resolution.
-- [Portfolio](https://github.com/michaelportale/michaelportale-website) — Personal portfolio site with project showcases and an in-browser Snake game.
-- [shiftlab](https://github.com/michaelportale/shiftlab) — Self-hosted replacement for Shift that supervises an iPhone from a Mac and enforces a schedule of blocked apps; a locked shift can't be ended early.
+## Projects
 
-## Background
+- [ShiftLab](https://github.com/michaelportale/shiftlab) (in progress): a tool I'm building to lock down my own iPhone so distracting apps are actually removed, using Apple device supervision.
+- Dynasty GM (private repo): a read-only tool for my dynasty fantasy football league on Sleeper. It pulls pending trade offers and saves timestamped snapshots. Trade evaluation isn't built yet.
+- ReelInbox (private repo): an agent that turns videos I save from Instagram and TikTok into notes.
+- LocalFlow (private repo): a Mac dictation app that runs fully on-device. I tested an on-device LLM cleanup step and chose not to ship it.
 
-- Contributor at [Social Branch](https://github.com/Social-Branch)
-- Interested in owning product surfaces end-to-end: from ambiguous requirements and system design through implementation, testing, and iteration
-
-## Find me
-
-- [michaelportale.com](https://michaelportale.com)
-- [LinkedIn](https://www.linkedin.com/in/mportale/)
+[michaelportale.com](https://michaelportale.com) · [LinkedIn](https://www.linkedin.com/in/mportale/) · [mvp2137@columbia.edu](mailto:mvp2137@columbia.edu)
