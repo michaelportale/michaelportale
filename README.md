@@ -8,6 +8,7 @@ I build full-stack products and AI tools, most recently as a founding engineer a
 
 ## Projects
 
+- [openGym iPhone app](https://github.com/michaelportale/opengym): an Expo and React Native iPhone app I built on my fork of an open-source gym tracker. It adds Apple Health sync, a WHOOP recovery card and training rules checked against their docs, with 2,596 tests that run in CI.
 - [ShiftLab](https://github.com/michaelportale/shiftlab) (in progress): a tool I'm building to lock down my own iPhone so distracting apps are actually removed, using Apple device supervision.
 - Dynasty GM (private repo): a read-only tool for my dynasty fantasy football league on Sleeper. It pulls pending trade offers and saves timestamped snapshots. Trade evaluation isn't built yet.
 - ReelInbox (private repo): an agent that turns videos I save from Instagram and TikTok into notes.
